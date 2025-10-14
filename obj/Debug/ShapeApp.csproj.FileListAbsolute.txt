@@ -1,0 +1,7 @@
+C:\Users\Jennipher\C#_OOP\ShapeApp\ShapeApp\bin\Debug\ShapeApp.exe.config
+C:\Users\Jennipher\C#_OOP\ShapeApp\ShapeApp\bin\Debug\ShapeApp.exe
+C:\Users\Jennipher\C#_OOP\ShapeApp\ShapeApp\bin\Debug\ShapeApp.pdb
+C:\Users\Jennipher\C#_OOP\ShapeApp\ShapeApp\obj\Debug\ShapeApp.csproj.AssemblyReference.cache
+C:\Users\Jennipher\C#_OOP\ShapeApp\ShapeApp\obj\Debug\ShapeApp.csproj.CoreCompileInputs.cache
+C:\Users\Jennipher\C#_OOP\ShapeApp\ShapeApp\obj\Debug\ShapeApp.exe
+C:\Users\Jennipher\C#_OOP\ShapeApp\ShapeApp\obj\Debug\ShapeApp.pdb
